@@ -6,3 +6,6 @@ logs/*.jsonl
 .streamlit/
 *.egg-info/
 .env
+Miniforge3-MacOSX-arm64.sh
+mlflow.db
+.DS_Store
